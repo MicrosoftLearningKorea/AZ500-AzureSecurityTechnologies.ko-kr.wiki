@@ -8,3 +8,6 @@ folk 한 원소스에서 최신버전으로 다시 가지고 오기
 https://blog.naver.com/hahaysh/223144725260
 
 
+
+https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Role-Based-Access-Control-(KO)---01---%EC%97%AD%ED%95%A0-%EA%B8%B0%EB%B0%98-%EC%95%A1%EC%84%B8%EC%8A%A4-%EC%A0%9C%EC%96%B4
+
