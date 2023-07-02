@@ -1,4 +1,4 @@
-[랩 08: Azure Firewall](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_08_AzureFirewall.md)
+# [랩 08: Azure Firewall](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_08_AzureFirewall.md)
 
 ### 연습 1 - 작업 4 - 5번
 * 애플리케이션 규칙
