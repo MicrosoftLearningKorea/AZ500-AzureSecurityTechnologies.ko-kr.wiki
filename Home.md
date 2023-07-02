@@ -1,5 +1,5 @@
 # 개요
-* 이 위키는 아래 링크의 MOC기반 실습에 도움이 될 만한 체크리스트를 담고 있습니다.
+> 이 위키는 아래 링크의 MOC기반 실습에 도움이 될 만한 체크리스트를 담고 있습니다.
 
 * https://github.com/MicrosoftLearning/AZ500-AzureSecurityTechnologies.ko-kr/tree/main/Instructions/Labs
 
