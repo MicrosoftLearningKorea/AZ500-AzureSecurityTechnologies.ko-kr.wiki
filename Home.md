@@ -9,7 +9,6 @@
 
 * https://blog.naver.com/hahaysh/223144725260
 
-
 [랩 01: 역할 기반 액세스 제어](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_01_RBAC)
 
 [랩 02: Azure Policy](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_02_AzurePolicy)
