@@ -4,4 +4,7 @@
 
 https://github.com/MicrosoftLearning/AZ500-AzureSecurityTechnologies.ko-kr/tree/main/Instructions/Labs
 
+folk 한 원소스에서 최신버전으로 다시 가지고 오기
+https://blog.naver.com/hahaysh/223144725260
+
 
