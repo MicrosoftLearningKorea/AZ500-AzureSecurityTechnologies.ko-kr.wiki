@@ -9,32 +9,33 @@
 
 * https://blog.naver.com/hahaysh/223144725260
 
-### 모듈 1
 
-* [01 Role Based Access Control (KO) 01 역할 기반 액세스 제어](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/01-Role-Based-Access-Control-(KO)---01---%EC%97%AD%ED%95%A0-%EA%B8%B0%EB%B0%98-%EC%95%A1%EC%84%B8%EC%8A%A4-%EC%A0%9C%EC%96%B4)
+[랩 01: 역할 기반 액세스 제어](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_01_RBAC)
 
-* [02 Azure Policy (KO) 02 Azure Policy](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/02-Azure-Policy-(KO)---02---Azure-Policy)
+[랩 02: Azure Policy](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_02_AzurePolicy)
 
-* [03 Resource Manager Locks (KO) 03 Resource Manager 잠금](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/03-Resource-Manager-Locks-(KO)---03---Resource-Manager-%EC%9E%A0%EA%B8%88)
+[랩 03: Resource Manager 잠금](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_03_AzureLocks)
 
-* [04 MFA, Conditional Access and AAD Identity Protection, Privileged Identity Management (KO) 04 MFA, 조건부 액세스 및 AAD ID 보호](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/04-MFA,-Conditional-Access-and-AAD-Identity-Protection,-Privileged-Identity-Management-(KO)---04---MFA,-%EC%A1%B0%EA%B1%B4%EB%B6%80-%EC%95%A1%EC%84%B8%EC%8A%A4-%EB%B0%8F-AAD-ID-%EB%B3%B4%ED%98%B8)
+[랩 04: MFA 및 조건부 액세스](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_04_MFAConditionalAccessandAADIdentityProtection)
 
-* [05 Azure AD Privileged Identity Management 05](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/05-Azure-AD-Privileged-Identity-Management-05)
+[랩 05: Azure AD Privileged Identity Management](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_05_PIM)
 
-* [06 Implement Directory Synchronization (KO) 06 디렉터리 동기화 구현](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/06-Implement-Directory-Synchronization-(KO)---06---%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC-%EB%8F%99%EA%B8%B0%ED%99%94-%EA%B5%AC%ED%98%84)
+[랩 06: 디렉터리 동기화 구현](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_06_ImplementDirectorySynchronization)
 
-### 모듈 2
+[랩 07: 네트워크 보안 그룹 및 애플리케이션 보안 그룹](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_07_NSGs)
 
-* [07 Network Security Groups and Application Security Groups (KO) 07 네트워크 보안 그룹 및 애플리케이션 보안 그룹](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/07-Network-Security-Groups-and-Application-Security-Groups-(KO)---07---%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%B3%B4%EC%95%88-%EA%B7%B8%EB%A3%B9-%EB%B0%8F-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%B3%B4%EC%95%88-%EA%B7%B8%EB%A3%B9)
+[랩 08: Azure Firewall](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_08_AzureFirewall)
 
-* [08 Azure Firewall (KO) 08 Azure Firewall](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/08-Azure-Firewall-(KO)---08---Azure-Firewall)
+[랩 09: ACR 및 AKS 구성 및 보안](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_09_ConfiguringandSecuringACRandAKS)
 
-* [09 Configuring and Securing ACR and AKS (KO) 09 ACR 및 AKS 구성 및 보안](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/09-Configuring-and-Securing-ACR-and-AKS-(KO)---09---ACR-%EB%B0%8F-AKS-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EB%B3%B4%EC%95%88)
+[랩 10: Key Vault(Always Encrypted를 설정하여 보안 데이터 구현)](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_10_KeyVaultImplementingSecureDatabysettingupAlwaysEncrypted)
 
-### 모듈 3
-* [10 Key Vault (Implementing Secure Data by setting up Always Encrypted) (KO) 10 Key Vault(Always Encrypted를 설정하여 보안 데이터 구현)](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/10-Key-Vault-(Implementing-Secure-Data-by-setting-up-Always-Encrypted)-(KO)---10---Key-Vault(Always-Encrypted%EB%A5%BC-%EC%84%A4%EC%A0%95%ED%95%98%EC%97%AC-%EB%B3%B4%EC%95%88-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AC%ED%98%84))
+[랩 11: Azure SQL Database 보호](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_11_SecuringAzureSQLDatabase)
 
-* [11 Securing Azure SQL Database (KO) 11 Azure SQL Database 보호](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/11-Securing-Azure-SQL-Database-(KO)---11---Azure-SQL-Database-%EB%B3%B4%ED%98%B8)
+[랩 12: 서비스 엔드포인트 및 보안 스토리지](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_12_SecuringAzureStorage)
 
-* [12 Service Endpoints and Securing Storage (KO) 12 서비스 엔드포인트 및 스토리지 보안](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/12-Service-Endpoints-and-Securing-Storage-(KO)---12---%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EB%B0%8F-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80-%EB%B3%B4%EC%95%88)
+[랩 13: Azure Monitor](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_13_Azure-Monitor)
 
+[랩 14: 클라우드용 Microsoft Defender](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_14_Microsoft-Defender-for-Cloud)
+
+[랩 15: Microsoft Sentinel](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_15_Microsoft-Sentinel)
