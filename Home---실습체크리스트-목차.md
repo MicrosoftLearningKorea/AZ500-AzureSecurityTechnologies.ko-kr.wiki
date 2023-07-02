@@ -9,17 +9,15 @@ https://blog.naver.com/hahaysh/223144725260
 
 # 1일차
 
-[Role Based Access Control (KO) 01 역할 기반 액세스 제어](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Role-Based-Access-Control-(KO)---01---%EC%97%AD%ED%95%A0-%EA%B8%B0%EB%B0%98-%EC%95%A1%EC%84%B8%EC%8A%A4-%EC%A0%9C%EC%96%B4)
+01 [Role Based Access Control (KO) 01 역할 기반 액세스 제어](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Role-Based-Access-Control-(KO)---01---%EC%97%AD%ED%95%A0-%EA%B8%B0%EB%B0%98-%EC%95%A1%EC%84%B8%EC%8A%A4-%EC%A0%9C%EC%96%B4)
 
-[Azure Policy (KO) 02 Azure Policy](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Azure-Policy-(KO)---02---Azure-Policy)
+02 [Azure Policy (KO) 02 Azure Policy](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Azure-Policy-(KO)---02---Azure-Policy)
 
-[Resource Manager Locks (KO) 03 Resource Manager 잠금](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Resource-Manager-Locks-(KO)---03---Resource-Manager-%EC%9E%A0%EA%B8%88)
+03 [Resource Manager Locks (KO) 03 Resource Manager 잠금](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Resource-Manager-Locks-(KO)---03---Resource-Manager-%EC%9E%A0%EA%B8%88)
 
-[MFA, Conditional Access and AAD Identity Protection, Privileged Identity Management (KO) 04 MFA, 조건부 액세스 및 AAD ID 보호](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/MFA,-Conditional-Access-and-AAD-Identity-Protection,-Privileged-Identity-Management-(KO)---04---MFA,-%EC%A1%B0%EA%B1%B4%EB%B6%80-%EC%95%A1%EC%84%B8%EC%8A%A4-%EB%B0%8F-AAD-ID-%EB%B3%B4%ED%98%B8)
+04 [MFA, Conditional Access and AAD Identity Protection, Privileged Identity Management (KO) 04 MFA, 조건부 액세스 및 AAD ID 보호](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/MFA,-Conditional-Access-and-AAD-Identity-Protection,-Privileged-Identity-Management-(KO)---04---MFA,-%EC%A1%B0%EA%B1%B4%EB%B6%80-%EC%95%A1%EC%84%B8%EC%8A%A4-%EB%B0%8F-AAD-ID-%EB%B3%B4%ED%98%B8)
 
-[Azure AD Privileged Identity Management 05](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Azure-AD-Privileged-Identity-Management-05)
+05 [Azure AD Privileged Identity Management 05](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Azure-AD-Privileged-Identity-Management-05)
 
-[Implement Directory Synchronization (KO) 06 디렉터리 동기화 구현](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Implement-Directory-Synchronization-(KO)---06---%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC-%EB%8F%99%EA%B8%B0%ED%99%94-%EA%B5%AC%ED%98%84)
-
-
+06 [Implement Directory Synchronization (KO) 06 디렉터리 동기화 구현](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/Implement-Directory-Synchronization-(KO)---06---%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC-%EB%8F%99%EA%B8%B0%ED%99%94-%EA%B5%AC%ED%98%84)
 
