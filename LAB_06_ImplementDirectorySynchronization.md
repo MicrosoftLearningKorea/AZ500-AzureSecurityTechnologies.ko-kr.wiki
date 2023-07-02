@@ -1,3 +1,5 @@
+# [랩 06: 디렉터리 동기화 구현](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_06_ImplementDirectorySynchronization.md)
+
 # 연습 1 – 작업 1 - 4번
 * 메모장에 복사해서 편집해서 작업하기
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/59b54bf8-a991-485f-8d0e-2f449c37f0d5)
