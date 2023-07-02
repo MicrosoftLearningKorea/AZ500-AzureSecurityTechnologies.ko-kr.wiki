@@ -1,4 +1,4 @@
-[랩 05: Azure AD Privileged Identity Management](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_05_PIM.md)
+# [랩 05: Azure AD Privileged Identity Management](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_05_PIM.md)
 
 # 연습 1 – 작업 1 - 2번
 * 새로 만들어진 테넌트는 금방 목록에 안보일수 있다.
