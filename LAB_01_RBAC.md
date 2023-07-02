@@ -1,16 +1,15 @@
 # [랩 01: 역할 기반 액세스 제어](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_01_RBAC.md)
 
 
-# 지시사항
+# 지시사항 - 랩파일다운로드
 * 바탕화면에 Allfiles를 F: 드라이브로 복사 
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/1eab8987-4ac1-44db-a80f-0efb636804da)
 
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/d3f2f161-8e3c-4430-9504-e210924747e7)
 
-# 사용자 매칭
+# 지시사항 - 랩시나리오
 * **최대식 = Joseph Price**
 * **정지우 = Isabel Garcia**
 * **최두리 = Dylan Williams**
-
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ef062413-1ddb-4866-bbd0-f7bead43faad)
 
 # 그룹명 매칭
