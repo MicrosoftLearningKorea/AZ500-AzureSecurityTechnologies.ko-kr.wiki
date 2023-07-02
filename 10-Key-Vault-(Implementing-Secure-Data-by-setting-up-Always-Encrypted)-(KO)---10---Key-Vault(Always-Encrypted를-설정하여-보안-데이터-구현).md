@@ -11,102 +11,72 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/8353c4b9-ba84-4d0b-8003-5ffe95f86d87)
 
 
-연습 3 – 작업 1
-3번
-이미지 참고
+### 연습 3 – 작업 1 - 3번
+* 이미지 참고
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/c1198421-aa9f-4747-adf5-a2c779025848)
 
-연습 3 – 작업 1
-10번
-이미지 참고
+### 연습 3 – 작업 1 - 10번
+* 이미지 참고
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/16965cc9-adcf-446d-87b1-380aef802f6f)
 
-연습 3 – 작업 3
-4번
-앞서 앱등록시 생성해둔 시크릿으로 문자열을 교체.
-
+### 연습 3 – 작업 3 - 4번
+* 앞서 앱등록시 생성해둔 시크릿으로 문자열을 교체.
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/47874834-9efe-4163-aee7-5b4afd0125e8)
 
-
-연습 3 – 작업 5
-1번
-서버이름을 복사해두고,, 
-“도구 모음”메뉴가 없음.  화면 중간에 “엑세스 구성“  “구성＂으로 이동.
+### 연습 3 – 작업 5 - 1번
+* 서버이름을 복사해두고,, 
+* “도구 모음”메뉴가 없음.  화면 중간에 “엑세스 구성“  “구성＂으로 이동.
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/1765b97f-1551-471c-b2f6-e3c1bc8a6650)
 
 
-연습 3 – 작업 5
-2번
-방화벽 규칙 추가
-
+### 연습 3 – 작업 5 - 2번
+* 방화벽 규칙 추가
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/0c7cb687-ae12-4820-abab-ea2f7470fe64)
 
 
-연습 3 – 작업 5
-7번
-
+### 연습 3 – 작업 5 - 7번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/c4056155-84d2-4b13-97b4-4b252f9fd5ec)
 
-연습 3 – 작업 5
-10번, 11번
+### 연습 3 – 작업 5 - 10번, 11번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/4b084068-175c-44c1-a8d9-60a6505e81b1)
 
 
-
-연습 3 – 작업 5
-12번
-
+### 연습 3 – 작업 5 - 12번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/e4bed0bc-00a1-420c-9edc-98d01d15264a)
 
-연습 3 – 작업 5
-14번
+### 연습 3 – 작업 5 - 14번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/f7ab7233-add4-4755-8d19-f665d0640b55)
 
-연습 3 – 작업 5
-15번
-암호화키를 로컬에 만들어 저장할수도 있겠지만,
-안전한 저장을 위해 KeyValut를 사용 
-
+### 연습 3 – 작업 5 - 15번
+* 암호화키를 로컬에 만들어 저장할수도 있겠지만,
+* 안전한 저장을 위해 KeyValut를 사용 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/5f1838cd-8fe4-449a-af9e-c1408755bf13)
 
-
-연습 3 – 작업 5
-17번
-오류가 나더라도 일단 무시
-키를 Azure KeyVault에 바로보는 것이 핵심
+### 연습 3 – 작업 5 - 17번
+* 오류가 나더라도 일단 무시
+* 키를 Azure KeyVault에 바로보는 것이 핵심
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/366e1a37-c538-4506-bcba-19a7a61880fa)
 
-
-연습 3 – 작업 5
-19번
-암호화 확인
+### 연습 3 – 작업 5 - 19번
+* 암호화 확인
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/b866e793-872d-48f6-b4bf-b5eee2e86c48)
 
-연습 4 – 작업 1
-3번, 4번, 5번
+### 연습 4 – 작업 1 - 3번, 4번, 5번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/71c52af1-d7ff-4646-afd7-12423543b513)
 
 
-연습 4 – 작업 1
-6번
+### 연습 4 – 작업 1 - 6번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ad279d4c-6614-4b94-872a-f900138a89f5)
 
-7번, 8번
-
+### 연습 4 – 작업 1 - 7번, 8번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/7e287f12-1dc0-438e-9130-21f5cca67e88)
 
-
-연습 4 – 작업 1
-11번, 12번, 13번, 14번
+### 연습 4 – 작업 1 - 11번, 12번, 13번, 14번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/8f5ca334-6ad9-4af3-ad3a-24bf851f5095)
 
 
-연습 4 – 작업 1
-15번
+### 연습 4 – 작업 1 - 15번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/683ae397-5519-4b51-9705-a6f37722e911)
-
-
-
 
 
 
