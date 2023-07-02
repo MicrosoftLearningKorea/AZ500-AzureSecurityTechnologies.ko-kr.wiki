@@ -6,7 +6,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/5b99b8db-7e33-4941-9153-ae094a3d9f7f)
 
 # 연습 1 – 작업 2 - 4번
-* “허용 위치“ “허용 되는 위치＂로 검색
+* “허용 되는 위치＂로 검색
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/5d241ac4-59e3-44c9-a14c-5abe02594094)
 
