@@ -12,13 +12,13 @@
 * **최두리 = Dylan Williams**
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ef062413-1ddb-4866-bbd0-f7bead43faad)
 
-# 그룹명 매칭
+# 지시사항 - 그룹명 매칭
 * **“선임 관리자”, “상위 관리자”, ”상급 관리자” 그룹 = “Senior Admins”그룹**
 * **“후임 관리자”, “하위 관리자”, “하급 관리자” 그룹 = “Junior Admins”그룹**
 
 # 연습 1 - 작업 1 - 1번
 * 로그인 계정은 “자료” 탭에서
-* **모든 리소스를 동일한 위치에 생성**
+* <r>**모든 리소스를 동일한 위치에 생성 한다.**<r>
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ebd7bc64-4eda-401a-8efc-8636e4affff6)
 
