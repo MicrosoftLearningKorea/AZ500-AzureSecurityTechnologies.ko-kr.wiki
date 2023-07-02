@@ -1,13 +1,15 @@
-### 연습 1 – 작업 3 - 2번
+# [랩 13: Azure Monitor](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_13_Azure%20Monitor.md)
+
+# 연습 1 – 작업 3 - 2번
 * 개요 페이지 내에 “데이터 원본에 연결“  “Azure VM(Virtual Machines)”항목 클릭 위치,,,
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/354d57e2-5029-4db0-8799-6ff543ed6ae6)
 
 
-### 연습 1 – 작업 4 - 4번, 5번, 6번
+# 연습 1 – 작업 4 - 4번, 5번, 6번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/d65dd2f0-0ef1-4eca-b07a-9e83e01f255a)
 
 
-### 연습 1 – 작업 5 - 4번, 5번
+# 연습 1 – 작업 5 - 4번, 5번
 * 금방 만들어졌기 때문에 결과가 없을수 있음. 
 * 기다리지 말고 다음으로 넘어가기.
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/9766dc81-460a-4e71-bdd2-b86c7096ef4a)
