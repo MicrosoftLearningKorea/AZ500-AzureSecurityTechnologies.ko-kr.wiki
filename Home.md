@@ -7,7 +7,7 @@
 
 * https://blog.naver.com/hahaysh/223144725260
 
-# 상단에 연습번호, 작업번호, 항목 번호를 확인하세요.
+> 상단에 연습번호, 작업번호, 항목 번호를 확인하세요.
 
 [랩 01: 역할 기반 액세스 제어](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/LAB_01_RBAC)
 
