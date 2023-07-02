@@ -1,6 +1,6 @@
 [Role-Based Access Control (KO) / 01 - 역할 기반 액세스 제어](https://github.com/MicrosoftLearning/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_01_RBAC.md)
 
-# 지시사항
+## 지시사항
 * 바탕화면에 Allfiles를 F: 드라이브로 복사 
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/d3f2f161-8e3c-4430-9504-e210924747e7)
