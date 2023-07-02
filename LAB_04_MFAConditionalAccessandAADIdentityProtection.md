@@ -6,10 +6,23 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/6a6c48dd-97cd-40cc-9aa7-e3bb8f5bc8c6)
 
+
+# 연습 2 – 작업 3 - 3번
+* 아래 생성하는 사용자의 자동생성 암호를 메모장에 복사해둔다.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/2723778a-5083-4a55-bf77-68b1fecf5ead)
+
+* 사용자 생성은 아래 그림을 참고한다.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/39e81474-08df-422d-be9c-66d6e7cd0f31)
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ec37ba60-b343-4d7b-938f-1a62337bb10d)
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/e23e6056-fa8f-4a71-97a1-5d39a05f5a45)
+
 # 연습 2 – 작업 4 - 2번
-* 현재 로그인한 관리자 계정 “LabUser” 계정의 속성편집 메뉴에서 사용량 위치를 미국으로 설정한다.
+* 현재 로그인한 관리자 계정 “LabUser” 계정의 속성편집 메뉴에서 사용량 위치를 미국으로 설정한.
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/3d5bb131-01a8-446e-9ac5-1ee4ceda6524)
+
 
 # 연습 2 – 작업 6 - 8번
 * 추가 이메일을 이용한 MFA은 넘어가도 된다.
@@ -25,8 +38,18 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/e32865c9-c7de-41f2-97b7-6f077c65e472)
 
-# 연습 4 – 작업 2 - 2번
-* “사용자 계정＂이라고 하면 현재 로그인 한 사용자, LabUser계정임.
+
+# 연습 4 – 작업 2 - 7번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/3eebcf19-5abf-4eda-a5f6-ae8fecccc0e1)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/50c3684a-e1de-4fc8-beed-a0ffea81106c)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/45e1935f-138d-456c-9548-2a28e62b73f3)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/56b21f09-03a8-4b59-96f0-f530d4f138d4)
+
+
 
 # 연습 4 – 작업 4 - 1번
 * 상단 테넌트 선택메뉴에서, 
