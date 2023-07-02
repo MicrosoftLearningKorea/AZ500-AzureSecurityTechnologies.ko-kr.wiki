@@ -1,3 +1,5 @@
+# [랩 02: Azure Policy](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_02_AzurePolicy.md)
+
 # 연습 1 – 작업 1 - 4번
 * **스크립트를 메모장에 옮겨서 작업할 것.**
 
