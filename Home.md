@@ -32,3 +32,9 @@
 * [09 Configuring and Securing ACR and AKS (KO) 09 ACR 및 AKS 구성 및 보안](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/09-Configuring-and-Securing-ACR-and-AKS-(KO)---09---ACR-%EB%B0%8F-AKS-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EB%B3%B4%EC%95%88)
 
 ### 모듈 3
+* [10 Key Vault (Implementing Secure Data by setting up Always Encrypted) (KO) 10 Key Vault(Always Encrypted를 설정하여 보안 데이터 구현)](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/10-Key-Vault-(Implementing-Secure-Data-by-setting-up-Always-Encrypted)-(KO)---10---Key-Vault(Always-Encrypted%EB%A5%BC-%EC%84%A4%EC%A0%95%ED%95%98%EC%97%AC-%EB%B3%B4%EC%95%88-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AC%ED%98%84))
+
+* [11 Securing Azure SQL Database (KO) 11 Azure SQL Database 보호](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/11-Securing-Azure-SQL-Database-(KO)---11---Azure-SQL-Database-%EB%B3%B4%ED%98%B8)
+
+* [12 Service Endpoints and Securing Storage (KO) 12 서비스 엔드포인트 및 스토리지 보안](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/wiki/12-Service-Endpoints-and-Securing-Storage-(KO)---12---%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EB%B0%8F-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80-%EB%B3%B4%EC%95%88)
+
