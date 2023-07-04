@@ -59,6 +59,11 @@
 * 바탕화면에 있는 파라미터파일을 열면 로그인 계정정보가 있다.
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/5f0d5ef5-c096-40e2-bbdc-c8d969437c1a)
 
+# 연습 4- 작업 4 - 12번
+* 토르브라우저로 붙어도 로그인이 차단되지 않는다. - 그냥 넘어간다.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/9f8e27ff-bc84-4a4f-8846-94fb09032e0d)
+
 
 # 연습 4 – 작업 5 - 2번
 * ADATUMLABXXXX 테넌트  Azure Active Directory로 이동후에 “관리＂메뉴.
