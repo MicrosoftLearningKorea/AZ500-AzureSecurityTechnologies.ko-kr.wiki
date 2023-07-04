@@ -55,10 +55,15 @@
 * 상단 테넌트 선택메뉴에서, 
 * ADATUMLABXXXX 테넌트 말고,, 초반에 클라우드셀 구성하고 가상머신 만들었던 테넌트로 전환후 작업한다.
 
+# 연습 4- 작업 4 - 5번
+* 바탕화면에 있는 파라미터파일을 열면 로그인 계정정보가 있다.
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/5f0d5ef5-c096-40e2-bbdc-c8d969437c1a)
+
+
 # 연습 4 – 작업 5 - 2번
 * ADATUMLABXXXX 테넌트  Azure Active Directory로 이동후에 “관리＂메뉴.
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/2b08ba11-be54-47d7-a877-94228c450fef)
 
 
-
+#
