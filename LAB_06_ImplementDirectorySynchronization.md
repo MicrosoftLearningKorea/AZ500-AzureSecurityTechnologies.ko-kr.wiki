@@ -20,6 +20,12 @@
 * 조금 여유를 가진다. – 인내의 새로고침이 필요
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/bb4a486a-6d82-4d60-90db-0cce4d69be4a)
 
+# 연습 2 – 작업 3 - 3번
+* 할당탭에서 역할추가에서 전역관리자 역할을 할당한다.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/b4745a86-8ccf-4b05-86d1-bce71b796587)
+
+
 
 # 연습 3 – 작업 1 - 1번
 * 처음에 생성한 테넌트로 이동
