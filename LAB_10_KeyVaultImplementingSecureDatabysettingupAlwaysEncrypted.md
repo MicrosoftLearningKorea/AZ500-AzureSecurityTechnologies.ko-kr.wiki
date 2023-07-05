@@ -60,7 +60,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/e4bed0bc-00a1-420c-9edc-98d01d15264a)
 
 # 연습 3 – 작업 5 - 14번
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/f7ab7233-add4-4755-8d19-f665d0640b55)
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/97b7ae48-0325-4c78-9c6f-fe2aabf08733)
 
 # 연습 3 – 작업 5 - 15번
 * 암호화키를 로컬에 만들어 저장할수도 있겠지만,
