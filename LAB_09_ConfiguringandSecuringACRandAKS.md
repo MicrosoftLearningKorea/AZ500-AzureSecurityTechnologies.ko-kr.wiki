@@ -5,8 +5,8 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/7bd70884-c36b-489e-b825-ecffc30215e9)
 
-
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/c865a74f-17d5-4f91-ba46-7a673864f110)
+* 크기를 잘 확인할것
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ede6cafd-bc74-4b0b-b60d-d8a835ca6fd1)
 
 
 # 연습 1 – 작업3 - 1번 ~ 6번
