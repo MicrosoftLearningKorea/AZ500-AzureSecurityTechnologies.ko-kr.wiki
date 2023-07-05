@@ -10,6 +10,9 @@
 * "공용" --> "public" 으로
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/0034e667-15cf-4218-9070-b636e39490b2)
 
+# 연습 1 – 작업 2 - 1번~6번
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/fea051e6-8a67-4350-822b-41b37877c8e6)
+
 
 # 연습 1 – 작업 3 - 1번 ~ 8번
 * 이미 생성 되어 있는지 확인. 
