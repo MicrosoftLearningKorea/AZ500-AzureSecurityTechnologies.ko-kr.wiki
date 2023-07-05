@@ -2,6 +2,8 @@
 
 # 연습 1 – 작업1 - 4번
 * ACR만들기
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/37be8103-b987-457d-b3a8-2f979b826d21)
+
 
 # 연습 1 – 작업3 - 1번 ~ 6번
 * AKS는 포탈에서 만드는 시나리오는 참고만하고, 
