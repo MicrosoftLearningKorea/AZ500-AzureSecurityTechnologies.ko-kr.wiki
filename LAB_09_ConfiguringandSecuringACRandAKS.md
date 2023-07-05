@@ -9,11 +9,6 @@
 > az aks create --name MyKubernetesCluster --resource-group AZ500LAB09 --location eastus --no-ssh-key --node-vm-size Standard_DS2_v2 --nodepool-name agentpool --node-count 1 --vm-set-type AvailabilitySet --network-plugin azure --dns-name-prefix MyKubernetesCluster-dns
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/9b891b63-0e9d-469f-b3de-2d59e880ec0f)
 
-# 연습 1 – 작업3 - 7번, 8번
-
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/b7661ef8-060c-44d3-b45a-12613961f393)
-
-
 # 연습 1 – 작업4 - 2번
 * 가상네트워크를 미리 만들어 둔다.
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ddd6519e-d263-451f-bc69-301d251b8204)
