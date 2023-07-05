@@ -6,9 +6,10 @@
 * 미국동부
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/b0623cfa-b240-4cf8-8d4b-512c61b19ab2)
 
-# 연습 1 – 작업 2 - 5번
-* “개인”  “private” 으로
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/587a2e48-80cd-4aa1-94c4-bd0aea2bc4e1)
+# 연습 1 – 작업 1 - 1번~7번
+* "공용" --> "public" 으로
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/0034e667-15cf-4218-9070-b636e39490b2)
+
 
 # 연습 1 – 작업 3 - 1번 ~ 8번
 * 이미 생성 되어 있는지 확인. 
