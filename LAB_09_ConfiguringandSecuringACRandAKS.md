@@ -1,6 +1,6 @@
 # [랩 09: ACR 및 AKS 구성 및 보안](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_09_ConfiguringandSecuringACRandAKS.MD)
 
-# 연습 1 – 작업3 - 1번 ~ 6번
+# 연습 1 – 작업3 - 1번 ~ 12번
 * AKS는 포탈에서 만들지 않는다.
 * 만드는 시나리오는 참고만하고, 
 * 필히 bash에서 생성 할 것.(실습 첫 항목 참고)
