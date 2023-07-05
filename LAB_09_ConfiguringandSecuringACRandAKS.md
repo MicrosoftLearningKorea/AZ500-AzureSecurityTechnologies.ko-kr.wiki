@@ -2,11 +2,9 @@
 
 # 연습 1 – 작업1 - 4번
 * ACR만들기
-
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/7bd70884-c36b-489e-b825-ecffc30215e9)
-
-* 크기를 잘 확인할것
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ede6cafd-bc74-4b0b-b60d-d8a835ca6fd1)
+* 포탈에서 만들지 말고, 아래 Command를 이용해사 만들어야 함.
+> az aks create --name MyKubernetesCluster --resource-group AZ500LAB09 --location eastus --no-ssh-key --node-vm-size Standard_DS2_v2 --nodepool-name agentpool --node-count 1 --vm-set-type AvailabilitySet --network-plugin azure --dns-name-prefix MyKubernetesCluster-dns
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/9b891b63-0e9d-469f-b3de-2d59e880ec0f)
 
 
 # 연습 1 – 작업3 - 1번 ~ 6번
