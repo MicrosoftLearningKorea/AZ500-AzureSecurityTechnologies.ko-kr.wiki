@@ -65,7 +65,7 @@
 # 연습 3 – 작업 5 - 15번
 * 암호화키를 로컬에 만들어 저장할수도 있겠지만,
 * 안전한 저장을 위해 KeyValut를 사용 
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/5f1838cd-8fe4-449a-af9e-c1408755bf13)
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/94912b37-9571-4b8e-b021-76015e99a0dd)
 
 # 연습 3 – 작업 5 - 17번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/6b66b689-3475-43dc-a4ba-fb55a00ff2c0)
