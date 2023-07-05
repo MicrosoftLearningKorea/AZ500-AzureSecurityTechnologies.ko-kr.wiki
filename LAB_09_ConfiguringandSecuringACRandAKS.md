@@ -18,9 +18,6 @@
 # 연습 1 – 작업5 - 4번
 * Code 편집기에서 ACR이름 수정하기
 
-# 연습 1 – 작업5 - 7번
-* 실행하는거 아님.
-* 출력 확인용
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/a70de85d-c5d1-44b5-882c-f05c41290622)
 
 
