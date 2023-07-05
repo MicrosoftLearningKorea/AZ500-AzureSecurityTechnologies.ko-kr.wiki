@@ -17,6 +17,12 @@
 # 연습 1 – 작업 3 - 1번 ~ 8번
 * 이미 생성 되어 있는지 확인. 
 * 있다면, 생성된 NSG와 규칙 활용
+
+# 연습 1 – 작업 3 - 8번
+* 오류있음 이단계는 넘어가기
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/f50893fd-7589-4295-ba75-ec4c6dd2d55c)
+
+
 # 연습 1 – 작업 3 - 11번
 * 아웃바운드 규칙 추가
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/b52b17aa-99ef-4cab-8401-21584065a4f4)
