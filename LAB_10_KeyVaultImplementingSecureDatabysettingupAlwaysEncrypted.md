@@ -2,7 +2,7 @@
 
 # 연습 1 – 작업 1 - 4번
 * 한글버전파일말고, 영문버전파일을 사용할것(한글파일은 오류남)
-[프로비저닝 파일 경로 - 영문경로](https://github.com/MicrosoftLearning/AZ500-AzureSecurityTechnologies/tree/master/Allfiles/Labs/10)
+> [프로비저닝 파일 경로 - 영문경로](https://github.com/MicrosoftLearning/AZ500-AzureSecurityTechnologies/tree/master/Allfiles/Labs/10)
 
 # 연습 2 – 작업 1 - 1번
 * 클라우드셀을 기존에 있는 구독과 리소스 그룹을 선택.
@@ -46,8 +46,7 @@
 # 연습 3 – 작업 5 - 6번
 * 프로비저닝 단계에서 Sql Server management Studio가 설치 안되어 있을수 있다. 
 * 아래 링크에서 다운로드 받아서 설치해준다.
-
-[Sql Server Management Studio](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16#download-ssms)
+> [Sql Server Management Studio](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16#download-ssms)
 
 
 # 연습 3 – 작업 5 - 7번
