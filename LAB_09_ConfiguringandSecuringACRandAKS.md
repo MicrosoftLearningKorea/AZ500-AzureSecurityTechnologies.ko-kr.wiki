@@ -2,7 +2,10 @@
 
 # 연습 1 – 작업1 - 4번
 * ACR만들기
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/37be8103-b987-457d-b3a8-2f979b826d21)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/7bd70884-c36b-489e-b825-ecffc30215e9)
+
+
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/c865a74f-17d5-4f91-ba46-7a673864f110)
 
 
