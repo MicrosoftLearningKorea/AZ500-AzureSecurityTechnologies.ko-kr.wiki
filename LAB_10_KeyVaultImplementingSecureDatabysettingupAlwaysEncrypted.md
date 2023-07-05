@@ -10,6 +10,9 @@
 
 # 연습 2 – 작업 1 - 9번
 * 액세스 정책 만들기
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/a544c1bb-a271-4199-947d-060daa00db0e)
+
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/8353c4b9-ba84-4d0b-8003-5ffe95f86d87)
 
 
