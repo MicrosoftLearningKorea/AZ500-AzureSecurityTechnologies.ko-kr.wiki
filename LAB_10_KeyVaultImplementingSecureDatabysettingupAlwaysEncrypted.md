@@ -70,7 +70,7 @@
 
 # 연습 3 – 작업 5 - 17번
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/6b66b689-3475-43dc-a4ba-fb55a00ff2c0)
-
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/366e1a37-c538-4506-bcba-19a7a61880fa)
 
 # 연습 3 – 작업 5 - 19번
 * 암호화 확인
