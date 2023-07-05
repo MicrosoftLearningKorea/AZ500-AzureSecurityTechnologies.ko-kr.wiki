@@ -68,9 +68,8 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/5f1838cd-8fe4-449a-af9e-c1408755bf13)
 
 # 연습 3 – 작업 5 - 17번
-* 오류가 나더라도 일단 무시
-* 키를 Azure KeyVault에 바로보는 것이 핵심
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/366e1a37-c538-4506-bcba-19a7a61880fa)
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/6b66b689-3475-43dc-a4ba-fb55a00ff2c0)
+
 
 # 연습 3 – 작업 5 - 19번
 * 암호화 확인
