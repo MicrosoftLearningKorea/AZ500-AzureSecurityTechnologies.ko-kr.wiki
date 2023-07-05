@@ -1,5 +1,9 @@
 # [랩 10: Key Vault(Always Encrypted를 설정하여 보안 데이터 구현)](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/blob/main/Instructions/Labs/LAB_10_KeyVaultImplementingSecureDatabysettingupAlwaysEncrypted.md)
 
+# 연습 1 – 작업 1 - 4번
+* 한글버전파일말고, 영문버전파일을 사용할것(한글파일은 오류남)
+[프로비저닝 파일 경로 - 영문경로](https://github.com/MicrosoftLearning/AZ500-AzureSecurityTechnologies/tree/master/Allfiles/Labs/10)
+
 # 연습 2 – 작업 1 - 1번
 * 클라우드셀을 기존에 있는 구독과 리소스 그룹을 선택.
 
