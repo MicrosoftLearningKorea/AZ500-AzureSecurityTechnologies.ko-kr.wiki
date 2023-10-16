@@ -35,7 +35,7 @@
 * 뒤에 숫자는 자료탭에 있는 사용자 계정 뒷쪽에 숫자를 복사해서 붙여준다.(아래 그림 참조)
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/c44ef260-3141-408f-88dd-0d15949f2c28)
 
-# 연습 1 - 작업 2 - 4번, 5번
+# 연습 2 - 작업 2 - 4번, 5번
 * "소유자"와 "구성원" 추가시에 "Joseph Price" 대신에
 * ** “자료“탭에 있는 사용자 풀네임로 검색한다.**
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/232068e7-8990-4d14-87e8-f228cab27a74)
