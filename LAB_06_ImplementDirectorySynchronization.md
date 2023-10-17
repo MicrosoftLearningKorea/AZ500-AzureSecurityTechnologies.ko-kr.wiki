@@ -74,7 +74,7 @@
 * VM에서 Azure AD Connect다운로드
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/8102f374-810e-481a-8cdc-8c7181a66a54)
 
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/d05df5c5-754c-4718-a2ac-c904629f6269)
+
 
 
 # 연습 3 – 작업 2 - 6번,7번
