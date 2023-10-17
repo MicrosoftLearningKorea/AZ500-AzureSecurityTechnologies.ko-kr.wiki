@@ -38,6 +38,8 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/09fddb27-8548-4a3e-82d7-fa0b5146b5e8)
 
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/9150ba37-aaed-4eab-8342-34bb5456d311)
+
 
 # 연습 3 – 작업 1 - 8번
 * Edge는 이미 설치가 되어 있다.
