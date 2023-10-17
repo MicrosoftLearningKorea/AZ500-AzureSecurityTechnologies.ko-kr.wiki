@@ -76,10 +76,12 @@
 
 
 
-
 # 연습 3 – 작업 2 - 6번,7번
 * Customize로 시작
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/8d474f48-4590-4789-9354-367b956eff3f)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/86a44083-bca6-474a-8774-79c27617f3d2)
+
 
 
 # 연습 3 – 작업 2 - 12번 ~ 15번
