@@ -36,6 +36,8 @@
 * 사설 IP가 아니라 부하분산장치 공용IP주소를 선택
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/030e2805-5d90-478a-a2ea-6fddffd58bb1)
 
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/09fddb27-8548-4a3e-82d7-fa0b5146b5e8)
+
 
 # 연습 3 – 작업 1 - 8번
 * Edge는 이미 설치가 되어 있다.
