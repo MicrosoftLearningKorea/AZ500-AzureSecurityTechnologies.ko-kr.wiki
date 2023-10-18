@@ -3,14 +3,18 @@
 # 연습 1 – 작업 3 - 2번
 * 개요 페이지 내에 “데이터 원본에 연결“  “Azure VM(Virtual Machines)”항목 클릭 위치,,,
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/354d57e2-5029-4db0-8799-6ff543ed6ae6)   
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ea21211a-2931-4144-9105-4cfa446c5fc8)   
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/cdcdd1e3-1a00-4817-afeb-2b5ca6fb0e8b)   
 
 
 
 
 # 연습 1 – 작업 4 - 4번, 5번, 6번
-![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/d65dd2f0-0ef1-4eca-b07a-9e83e01f255a)
+* 구버전   
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/d65dd2f0-0ef1-4eca-b07a-9e83e01f255a)   
+
+* 신버전   
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ea21211a-2931-4144-9105-4cfa446c5fc8)   
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/cdcdd1e3-1a00-4817-afeb-2b5ca6fb0e8b)   
+
 
 
 # 연습 1 – 작업 5 - 4번, 5번
