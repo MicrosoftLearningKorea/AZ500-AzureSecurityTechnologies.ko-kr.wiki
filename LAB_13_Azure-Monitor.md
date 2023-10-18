@@ -14,6 +14,7 @@
 * 신버전   
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/ea21211a-2931-4144-9105-4cfa446c5fc8)   
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/cdcdd1e3-1a00-4817-afeb-2b5ca6fb0e8b)   
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/25e79cf2-eddd-4145-ac21-dc6a3c693d8b)   
 
 
 
