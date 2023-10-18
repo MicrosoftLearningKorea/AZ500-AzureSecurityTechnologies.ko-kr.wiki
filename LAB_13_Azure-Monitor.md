@@ -16,6 +16,10 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/cdcdd1e3-1a00-4817-afeb-2b5ca6fb0e8b)   
 ![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/25e79cf2-eddd-4145-ac21-dc6a3c693d8b)   
 
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/2038097e-b047-484c-9b30-8942a9088997)   
+![image](https://github.com/MicrosoftLearningKorea/AZ500-AzureSecurityTechnologies.ko-kr/assets/24690076/a40f6b66-b92a-4a08-a519-2d331f10ff7a)   
+
+
 
 
 # 연습 1 – 작업 5 - 4번, 5번
